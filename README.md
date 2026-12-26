@@ -1,5 +1,5 @@
-## Hi
-🔭 I’m currently working on nothing
+## 
+🧠 I’m currently working on building resilient software systems inspired by how biological brains compute, adapt, and survive failure.
 
 <!--
 **maiaiai21/maiaiai21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
